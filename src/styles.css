@@ -522,3 +522,24 @@ input[type='range'] {
     transition: none;
   }
 }
+/* Fix CSS Grid overflow from long code blocks and improve narrow mobile layout */
+.stack {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+
+.panel,
+.preview-card {
+  min-width: 0;
+}
+
+.code-block {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 480px) {
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
