@@ -1,6 +1,6 @@
 # AI Lighting Director
 
-Live URL: [PASTE YOUR VERCEL URL HERE]
+Live URL: [https://flyrank-ai-lighting.vercel.app/]
 Companion repo: https://github.com/2430163-droid/flyrank-capstone
 
 ## Project Brief
